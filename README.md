@@ -1,52 +1,53 @@
-# ◷ Jornada
+﻿# â—· Jornada
 
 **Control de jornada laboral, tareas y productividad para Windows.**
-Mide tus horas productivas, organiza tus tareas, mantén el foco y comparte con tu equipo solo lo acordado, de forma transparente.
+Mide tus horas productivas, organiza tus tareas, mantÃ©n el foco y comparte con tu equipo solo lo acordado, de forma transparente.
 
-## ⬇ Descargar
+## â¬‡ Descargar
 
 ### [Descargar Jornada para Windows](https://github.com/ChristianWork05/Jornada-descargas/releases/latest/download/JornadaSetup.exe)
 
-Versión actual: **1.1.0**. Ver [todas las versiones](https://github.com/ChristianWork05/Jornada-descargas/releases).
+VersiÃ³n actual: **1.1.0**. Ver [todas las versiones](https://github.com/ChristianWork05/Jornada-descargas/releases).
 
-Requisitos: Windows 10 u 11 de 64 bits. No necesitas instalar nada más.
+Requisitos: Windows 10 u 11 de 64 bits. No necesitas instalar nada mÃ¡s.
 
-## Cómo instalar
+## CÃ³mo instalar
 
-1. Descarga `JornadaSetup.exe` y ábrelo con doble clic.
-2. Si Windows muestra **«Windows protegió su PC»**, pulsa **Más información** y luego **Ejecutar de todas formas**.
-   Aparece porque el instalador todavía no tiene firma digital de pago; el programa es seguro.
-3. Acepta la licencia y elige el tipo de instalación:
+1. Descarga `JornadaSetup.exe` y Ã¡brelo con doble clic.
+2. Si Windows muestra **Â«Windows protegiÃ³ su PCÂ»**, pulsa **MÃ¡s informaciÃ³n** y luego **Ejecutar de todas formas**.
+   Aparece porque el instalador todavÃ­a no tiene firma digital de pago; el programa es seguro.
+3. Acepta la licencia y elige el tipo de instalaciÃ³n:
    - **Personal**: para tu propio equipo, con control total.
    - **Empresa**: para el PC de un trabajador. Se protegen las reglas con un PIN de supervisor y se elige el perfil del puesto y la carpeta del equipo.
-4. Al abrir Jornada por primera vez verás el aviso de privacidad y un asistente de tres pasos: tu nombre, tu meta y tu horario, y qué cuenta como trabajo.
+4. Al abrir Jornada por primera vez verÃ¡s el aviso de privacidad y un asistente de tres pasos: tu nombre, tu meta y tu horario, y quÃ© cuenta como trabajo.
 
-## Qué hace
+## QuÃ© hace
 
 - **Para el trabajador:**
   - horas productivas en tiempo real;
-  - plan del día y de la semana;
-  - tareas con registro automático;
+  - plan del dÃ­a y de la semana;
+  - tareas con registro automÃ¡tico;
   - hoja de horas, modo foco, alarmas;
-  - logros, récords y reportes PDF.
+  - logros, rÃ©cords y reportes PDF.
 - **Para el supervisor:**
-  - panel de equipo: quién trabaja ahora, horas frente a la meta, puntualidad y tareas;
+  - panel de equipo: quiÃ©n trabaja ahora, horas frente a la meta, puntualidad y tareas;
   - reglas protegidas con PIN;
   - registro de cambios.
-- **Acuerdo jefe–empleado:**
-  - ambos acuerdan qué se mide y qué se comparte;
+- **Acuerdo jefeâ€“empleado:**
+  - ambos acuerdan quÃ© se mide y quÃ© se comparte;
   - Jornada lo cumple y los dos ven lo mismo.
 - **Privacidad:**
-  - sin capturas de pantalla, sin registro de teclas y sin leer el contenido de páginas o archivos;
+  - sin capturas de pantalla, sin registro de teclas y sin leer el contenido de pÃ¡ginas o archivos;
   - los datos se guardan en el propio PC.
 
-## Instalación silenciosa para empresas
+## InstalaciÃ³n silenciosa para empresas
 
 ```
-JornadaSetup.exe /VERYSILENT /EMPRESA="Mi Empresa" /NOMBRE="Ana Pérez" /META=40 /PIN=123456 /PERFIL=ventas /EQUIPO="G:\Mi unidad\Jornada Empresa"
+JornadaSetup.exe /VERYSILENT /EMPRESA="Mi Empresa" /NOMBRE="Ana PÃ©rez" /META=40 /PIN=Clave2026x /PAIS=MX /PERFIL=ventas /EQUIPO="G:\Mi unidad\Jornada Empresa"
 ```
 
 Perfiles: `general`, `desarrollo`, `diseno`, `marketing`, `ventas`, `soporte`, `administracion`, `estricto`.
 
 ---
-© 2026 ChrisDev · Todos los derechos reservados.
+Â© 2026 ChrisDev Â· Todos los derechos reservados.
+
