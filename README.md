@@ -1,4 +1,4 @@
-# â—· Jornada
+# ◷ Jornada
 
 **Control de jornada laboral, tareas y productividad para Windows.**
 Mide tus horas productivas, organiza tus tareas, mantén el foco y comparte con tu equipo solo lo acordado, de forma transparente.
@@ -7,7 +7,7 @@ Mide tus horas productivas, organiza tus tareas, mantén el foco y comparte con 
 
 ### [Descargar Jornada para Windows](https://github.com/ChristianWork05/Jornada-descargas/releases/latest/download/JornadaSetup.exe)
 
-Versión actual: **1.2.0**. Ver [todas las versiones](https://github.com/ChristianWork05/Jornada-descargas/releases).
+Versión actual: **1.3.0**. Ver [todas las versiones](https://github.com/ChristianWork05/Jornada-descargas/releases).
 
 Requisitos: Windows 10 u 11 de 64 bits. No necesitas instalar nada más.
 
@@ -33,6 +33,11 @@ Requisitos: Windows 10 u 11 de 64 bits. No necesitas instalar nada más.
   - panel de equipo: quién trabaja ahora, horas frente a la meta, puntualidad y tareas;
   - reglas protegidas con PIN;
   - registro de cambios.
+- **Para el jefe, también en el teléfono:**
+  - abre el [panel del equipo](https://christianwork05.github.io/jornada-panel/) en el móvil o en cualquier navegador e instálalo como una app (gratis, sin tiendas);
+  - en el PC: *Equipo → Ver en el teléfono* y escanea el código QR;
+  - quién trabaja ahora, horas, puntualidad, tareas, aprobar semanas y enviar reconocimientos;
+  - cada teléfono tiene su propia llave y se puede quitar desde el PC al instante.
 - **Acuerdo jefe–empleado:**
   - ambos acuerdan qué se mide y qué se comparte;
   - Jornada lo cumple y los dos ven lo mismo.
