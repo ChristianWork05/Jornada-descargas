@@ -7,7 +7,7 @@ Mide tus horas productivas, organiza tus tareas, mantén el foco y comparte con 
 
 ### [Descargar Jornada para Windows](https://github.com/ChristianWork05/Jornada-descargas/releases/latest/download/JornadaSetup.exe)
 
-Versión actual: **1.6.0**. Ver [todas las versiones](https://github.com/ChristianWork05/Jornada-descargas/releases).
+Versión actual: **1.6.1**. Ver [todas las versiones](https://github.com/ChristianWork05/Jornada-descargas/releases).
 
 Requisitos: Windows 10 u 11 de 64 bits. No necesitas instalar nada más.
 
