@@ -1,0 +1,52 @@
+# ◷ Jornada
+
+**Control de jornada laboral, tareas y productividad para Windows.**
+Mide tus horas productivas, organiza tus tareas, mantén el foco y comparte con tu equipo solo lo acordado, de forma transparente.
+
+## ⬇ Descargar
+
+### [Descargar Jornada para Windows](https://github.com/ChristianWork05/Jornada-descargas/releases/latest/download/JornadaSetup.exe)
+
+Versión actual: **1.1.0**. Ver [todas las versiones](https://github.com/ChristianWork05/Jornada-descargas/releases).
+
+Requisitos: Windows 10 u 11 de 64 bits. No necesitas instalar nada más.
+
+## Cómo instalar
+
+1. Descarga `JornadaSetup.exe` y ábrelo con doble clic.
+2. Si Windows muestra **«Windows protegió su PC»**, pulsa **Más información** y luego **Ejecutar de todas formas**.
+   Aparece porque el instalador todavía no tiene firma digital de pago; el programa es seguro.
+3. Acepta la licencia y elige el tipo de instalación:
+   - **Personal**: para tu propio equipo, con control total.
+   - **Empresa**: para el PC de un trabajador. Se protegen las reglas con un PIN de supervisor y se elige el perfil del puesto y la carpeta del equipo.
+4. Al abrir Jornada por primera vez verás el aviso de privacidad y un asistente de tres pasos: tu nombre, tu meta y tu horario, y qué cuenta como trabajo.
+
+## Qué hace
+
+- **Para el trabajador:**
+  - horas productivas en tiempo real;
+  - plan del día y de la semana;
+  - tareas con registro automático;
+  - hoja de horas, modo foco, alarmas;
+  - logros, récords y reportes PDF.
+- **Para el supervisor:**
+  - panel de equipo: quién trabaja ahora, horas frente a la meta, puntualidad y tareas;
+  - reglas protegidas con PIN;
+  - registro de cambios.
+- **Acuerdo jefe–empleado:**
+  - ambos acuerdan qué se mide y qué se comparte;
+  - Jornada lo cumple y los dos ven lo mismo.
+- **Privacidad:**
+  - sin capturas de pantalla, sin registro de teclas y sin leer el contenido de páginas o archivos;
+  - los datos se guardan en el propio PC.
+
+## Instalación silenciosa para empresas
+
+```
+JornadaSetup.exe /VERYSILENT /EMPRESA="Mi Empresa" /NOMBRE="Ana Pérez" /META=40 /PIN=123456 /PERFIL=ventas /EQUIPO="G:\Mi unidad\Jornada Empresa"
+```
+
+Perfiles: `general`, `desarrollo`, `diseno`, `marketing`, `ventas`, `soporte`, `administracion`, `estricto`.
+
+---
+© 2026 ChrisDev · Todos los derechos reservados.
