@@ -7,7 +7,7 @@ Mide tus horas productivas, organiza tus tareas, mantén el foco y comparte con 
 
 ### [Descargar Jornada para Windows](https://github.com/ChristianWork05/Jornada-descargas/releases/latest/download/JornadaSetup.exe)
 
-Versión actual: **1.4.0**. Ver [todas las versiones](https://github.com/ChristianWork05/Jornada-descargas/releases).
+Versión actual: **1.5.0**. Ver [todas las versiones](https://github.com/ChristianWork05/Jornada-descargas/releases).
 
 Requisitos: Windows 10 u 11 de 64 bits. No necesitas instalar nada más.
 
@@ -28,6 +28,8 @@ Requisitos: Windows 10 u 11 de 64 bits. No necesitas instalar nada más.
   - plan del día y de la semana;
   - tareas con registro automático;
   - reuniones que cuentan solas: las videollamadas (Teams, Zoom, Meet…) se detectan y las presenciales se marcan con un toque;
+  - **actas de reuniones**: transcribe la reunión en tu PC y te deja el resumen, las decisiones y las tareas propuestas para aceptarlas, con PDF;
+  - **asistente con IA**: «recuérdame llamar a Marta mañana a las 10», «planifica mi día», «¿qué vence esta semana?»;
   - hoja de horas, modo foco, alarmas;
   - logros, récords y reportes PDF.
 - **Para el supervisor:**
@@ -44,7 +46,8 @@ Requisitos: Windows 10 u 11 de 64 bits. No necesitas instalar nada más.
   - Jornada lo cumple y los dos ven lo mismo.
 - **Privacidad:**
   - sin capturas de pantalla, sin registro de teclas y sin leer el contenido de páginas o archivos;
-  - nunca abre el micrófono ni la cámara: solo mira si otro programa los está usando, como el icono de Windows;
+  - la cámara nunca se usa; el micrófono solo se graba si tú pides transcribir una reunión, y todo se procesa en tu PC;
+  - la IA (gratis) funciona en el propio PC: ni tus reuniones ni tus mensajes salen del equipo;
   - los datos se guardan en el propio PC.
 
 ## Instalación silenciosa para empresas
