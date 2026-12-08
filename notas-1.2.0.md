@@ -1,4 +1,4 @@
-﻿## Jornada 1.2.0
+## Jornada 1.2.0
 
 **Descarga `JornadaSetup.exe`** (en «Assets») y ábrelo. Si Windows muestra «Windows protegió su PC»: **Más información → Ejecutar de todas formas**.
 
