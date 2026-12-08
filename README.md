@@ -7,7 +7,7 @@ Mide tus horas productivas, organiza tus tareas, mantén el foco y comparte con 
 
 ### [Descargar Jornada para Windows](https://github.com/ChristianWork05/Jornada-descargas/releases/latest/download/JornadaSetup.exe)
 
-Versión actual: **1.3.0**. Ver [todas las versiones](https://github.com/ChristianWork05/Jornada-descargas/releases).
+Versión actual: **1.4.0**. Ver [todas las versiones](https://github.com/ChristianWork05/Jornada-descargas/releases).
 
 Requisitos: Windows 10 u 11 de 64 bits. No necesitas instalar nada más.
 
@@ -27,6 +27,7 @@ Requisitos: Windows 10 u 11 de 64 bits. No necesitas instalar nada más.
   - horas productivas en tiempo real;
   - plan del día y de la semana;
   - tareas con registro automático;
+  - reuniones que cuentan solas: las videollamadas (Teams, Zoom, Meet…) se detectan y las presenciales se marcan con un toque;
   - hoja de horas, modo foco, alarmas;
   - logros, récords y reportes PDF.
 - **Para el supervisor:**
@@ -43,6 +44,7 @@ Requisitos: Windows 10 u 11 de 64 bits. No necesitas instalar nada más.
   - Jornada lo cumple y los dos ven lo mismo.
 - **Privacidad:**
   - sin capturas de pantalla, sin registro de teclas y sin leer el contenido de páginas o archivos;
+  - nunca abre el micrófono ni la cámara: solo mira si otro programa los está usando, como el icono de Windows;
   - los datos se guardan en el propio PC.
 
 ## Instalación silenciosa para empresas
